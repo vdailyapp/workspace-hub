@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or setup help
+    url: https://github.com/vdailyapp/workspace-hub/discussions
+    about: Ask how to install, configure or use the hub.
+  - name: Security vulnerability
+    url: https://github.com/vdailyapp/workspace-hub/security/advisories/new
+    about: Report it privately, not as a public issue.

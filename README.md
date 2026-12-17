@@ -1,5 +1,8 @@
 # Workspace Hub
 
+[![npm](https://img.shields.io/npm/v/workspace-hub?label=npm)](https://www.npmjs.com/package/workspace-hub)
+[![release](https://img.shields.io/github/v/release/vdailyapp/workspace-hub)](https://github.com/vdailyapp/workspace-hub/releases/latest)
+
 A local web hub for a multi-repo workspace. One native binary serves a browser UI on `127.0.0.1` that puts your
 repos, terminals, AI coding agents, docs and logs in one place.
 
@@ -32,6 +35,19 @@ npx workspace-hub                      # serves http://127.0.0.1:7700
 ```
 
 Open the login link printed in the log (`/api/login?token=…`).
+
+npm packages: install only [`workspace-hub`](https://www.npmjs.com/package/workspace-hub), the launcher. npm adds the
+package with the binaries for your platform on its own:
+
+| Package | Platform |
+| --- | --- |
+| [`workspace-hub`](https://www.npmjs.com/package/workspace-hub) | launcher (`npx workspace-hub`), any platform |
+| [`workspace-hub-linux-x64`](https://www.npmjs.com/package/workspace-hub-linux-x64) | Linux x64 (glibc) |
+| [`workspace-hub-linux-arm64`](https://www.npmjs.com/package/workspace-hub-linux-arm64) | Linux arm64 (glibc) |
+| [`workspace-hub-darwin-x64`](https://www.npmjs.com/package/workspace-hub-darwin-x64) | macOS Intel |
+| [`workspace-hub-darwin-arm64`](https://www.npmjs.com/package/workspace-hub-darwin-arm64) | macOS Apple silicon |
+
+`--omit=optional` / `--no-optional` skips the platform package, and the launcher then stops with an error.
 
 Without Node.js, download the archive for your platform from
 [Releases](https://github.com/vdailyapp/workspace-hub/releases) (`workspace-hub-<target>.tar.gz`, checked against

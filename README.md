@@ -9,6 +9,20 @@ repos, terminals, AI coding agents, docs and logs in one place.
 This repository is the public home of Workspace Hub: report bugs, request features, ask questions, download
 releases and read the guides here. The source code is developed in a separate repository.
 
+## Links
+
+- **npm:** [`workspace-hub`](https://www.npmjs.com/package/workspace-hub) (launcher) ·
+  [`workspace-hub-linux-x64`](https://www.npmjs.com/package/workspace-hub-linux-x64) ·
+  [`workspace-hub-linux-arm64`](https://www.npmjs.com/package/workspace-hub-linux-arm64) ·
+  [`workspace-hub-darwin-x64`](https://www.npmjs.com/package/workspace-hub-darwin-x64) ·
+  [`workspace-hub-darwin-arm64`](https://www.npmjs.com/package/workspace-hub-darwin-arm64)
+- **Releases:** [latest](https://github.com/vdailyapp/workspace-hub/releases/latest) ·
+  [all releases](https://github.com/vdailyapp/workspace-hub/releases) ·
+  [install script](https://github.com/vdailyapp/workspace-hub/releases/latest/download/install.sh)
+- **Help:** [issues](https://github.com/vdailyapp/workspace-hub/issues) ·
+  [discussions](https://github.com/vdailyapp/workspace-hub/discussions) ·
+  [wiki](https://github.com/vdailyapp/workspace-hub/wiki)
+
 ## What it does
 
 - **Git and review:** diff and stage changes across every repo in the workspace, browse history, leave line comments,
